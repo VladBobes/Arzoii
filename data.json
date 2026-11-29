@@ -4696,6 +4696,15 @@
       "amount": 65,
       "note": "Plastic",
       "date": "2026-11-27T16:15:21.590Z"
+    },
+    {
+      "id": "mx2daqs8s7i",
+      "type": "direct",
+      "from": "bubelu",
+      "to": "bobe",
+      "amount": 5494.5,
+      "note": "Settlement",
+      "date": "2026-11-29T21:44:55.832Z"
     }
   ]
 }

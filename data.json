@@ -4705,6 +4705,15 @@
       "amount": 5494.5,
       "note": "Settlement",
       "date": "2026-11-29T21:44:55.832Z"
+    },
+    {
+      "id": "mx3xnpabhkl",
+      "type": "direct",
+      "from": "bobe",
+      "to": "bubelu",
+      "amount": 150,
+      "note": "12 rosii, 9 verzi, 54 psyllo",
+      "date": "2026-12-01T00:02:38.915Z"
     }
   ]
 }

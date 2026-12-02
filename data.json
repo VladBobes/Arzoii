@@ -4714,15 +4714,6 @@
       "amount": 150,
       "note": "12 rosii, 9 verzi, 54 psyllo",
       "date": "2026-12-01T00:02:38.915Z"
-    },
-    {
-      "id": "mx62lwhoc64",
-      "type": "direct",
-      "from": "bobe",
-      "to": "bubelu",
-      "amount": 150,
-      "note": "Ape",
-      "date": "2026-12-02T11:56:45.372Z"
     }
   ]
 }

@@ -4705,6 +4705,15 @@
       "amount": 5494.5,
       "note": "Settlement",
       "date": "2026-11-29T21:44:55.832Z"
+    },
+    {
+      "id": "mxefhfjdfij",
+      "type": "direct",
+      "from": "bobe",
+      "to": "bubelu",
+      "amount": 265,
+      "note": "Apa",
+      "date": "2026-12-08T08:19:21.193Z"
     }
   ]
 }

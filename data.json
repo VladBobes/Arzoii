@@ -4723,6 +4723,15 @@
       "amount": 440,
       "note": "Brichete",
       "date": "2026-12-08T08:19:28.625Z"
+    },
+    {
+      "id": "mxhy5aiwcx3",
+      "type": "direct",
+      "from": "bobe",
+      "to": "bubelu",
+      "amount": 263,
+      "note": "Ape brichete",
+      "date": "2026-12-10T19:25:06.056Z"
     }
   ]
 }
